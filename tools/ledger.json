@@ -36,7 +36,7 @@
   },
   {
     "n": "4",
-    "what": "libraries of our own, in place of 7-Zip, Calibre, ImageMagick and Blender",
+    "what": "open-source Python libraries for archives, books, images and 3D models",
     "name": "Libraries",
     "href": "https://crisptech.dev/libraries/",
     "source": "https://crisptech.dev/libraries/"

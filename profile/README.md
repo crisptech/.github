@@ -1,15 +1,18 @@
-<p><b>Sponsor our developers</b> · <a href="https://github.com/sponsors/luciertanner">@luciertanner</a> builds every Crisp Tech app.</p>
-
 <a href="https://crisptech.dev"><img src="assets/nothing-extra.svg" width="100%" alt="Crisp Tech. A contribution graph with all 366 squares filled; the ones that are not needed fall away and the 161 left shrink into a thin line that writes NOTHING EXTRA. Independent software for Windows."></a>
 
-<p>
-<a href="https://github.com/crisptech/childlock"><img src="assets/childlock.svg" width="49%" alt="ChildLock. Lock your keyboard and mouse with one shortcut. 1,000,000 random key presses, 0 unlocks. 0.3.0 · 421 KB."></a>
-<a href="https://github.com/crisptech/Latheport"><img src="assets/latheport.svg" width="49%" alt="Latheport. Convert, compress, edit or extract any file. Every result is reopened and checked against the original. 1.5.3 · 79.6 MB."></a>
-<a href="https://github.com/crisptech/bible-widget"><img src="assets/bible-widget.svg" width="49%" alt="Bible Widget. A Bible verse widget for the Windows desktop. 34 translations in 27 languages. 2.1.0 · 70.5 MB."></a>
-<a href="https://github.com/crisptech/framekeep"><img src="assets/framekeep.svg" width="49%" alt="FrameKeep. A low-power, tiny-file screen and camera recorder. 38 MB of RAM while idle in the tray. 3.1.1 · 43.5 MB."></a>
-<a href="https://github.com/crisptech/project-faraday"><img src="assets/faraday.svg" width="49%" alt="Faraday. An offline-first password vault. Argon2id and AES-256-GCM, no network calls. 3.0.0 · 53.3 MB."></a>
-<a href="https://crisptech.dev/libraries/"><img src="assets/libraries.svg" width="49%" alt="Our own parts. packport, bookport, pixport and meshport. In place of 7-Zip, Calibre, ImageMagick and Blender. 4 libraries · MIT."></a>
-<a href="https://x.com/crisptechdev"><img src="assets/farther.svg" width="98.5%" alt="Farther. Chart an unknown world outward from a single campfire. Free, in the browser. Still being drawn. release ??."></a>
-</p>
+<table>
+<tr><td align="right"><a href="https://github.com/crisptech/childlock#features"><b>1,000,000</b></a></td><td>random key presses, 0 unlocks · <a href="https://github.com/crisptech/childlock">ChildLock</a> <sub>0.3.0</sub></td></tr>
+<tr><td align="right"><a href="https://github.com/crisptech/framekeep#whats-new-in-31"><b>38 MB</b></a></td><td>of RAM while idle in the tray · <a href="https://github.com/crisptech/framekeep">FrameKeep</a> <sub>3.1.1</sub></td></tr>
+<tr><td align="right"><a href="https://github.com/crisptech/bible-widget#features"><b>36</b></a></td><td>Bible translations in 27 languages · <a href="https://github.com/crisptech/bible-widget">Bible Widget</a> <sub>2.3.0</sub></td></tr>
+<tr><td align="right"><a href="https://games.crisptech.dev/jailbreak/"><b>32</b></a></td><td>player slots on our Counter-Strike: Source server · <a href="https://games.crisptech.dev/jailbreak/">Crisp Jailbreak</a></td></tr>
+<tr><td align="right"><a href="https://github.com/crisptech/Latheport/blob/main/CHANGELOG.md"><b>8</b></a></td><td>outside programs it no longer needs, Blender and Calibre among them · <a href="https://github.com/crisptech/Latheport">Latheport</a> <sub>1.5.3</sub></td></tr>
+<tr><td align="right"><a href="https://crisptech.dev/libraries/"><b>4</b></a></td><td>libraries of our own, in place of 7-Zip, Calibre, ImageMagick and Blender · <a href="https://crisptech.dev/libraries/">Libraries</a></td></tr>
+<tr><td align="right"><a href="https://github.com/crisptech/duetport#readme"><b>3</b></a></td><td>music services in one window · <a href="https://github.com/crisptech/duetport">Duetport</a> <sub>0.8.0</sub></td></tr>
+<tr><td align="right"><a href="https://github.com/crisptech/project-faraday#overview"><b>0</b></a></td><td>network calls from a password vault · <a href="https://github.com/crisptech/project-faraday">Faraday</a> <sub>4.1.0</sub></td></tr>
+<tr><td align="right"><a href="https://github.com/crisptech/crisp-browser#security-status-read-before-use"><b>0</b></a></td><td>connections in 5 idle minutes · <a href="https://github.com/crisptech/crisp-browser">Crisp browser</a> <sub>0.22.0, developer preview</sub></td></tr>
+<tr><td align="right"><b>??</b></td><td>release date · <a href="https://games.crisptech.dev/">Farther</a> <sub>in development</sub></td></tr>
+</table>
 
-[Website](https://crisptech.dev) · [X](https://x.com/crisptechdev) · [Discord](https://discord.gg/dRMRGCG9Fk)
+<sub>Each number links to where it was measured or counted.</sub>
+
+[Website](https://crisptech.dev) · [Games](https://games.crisptech.dev) · [X](https://x.com/crisptechdev) · [Discord](https://discord.gg/dRMRGCG9Fk) · [Sponsor](https://github.com/sponsors/luciertanner)

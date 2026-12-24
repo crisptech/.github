@@ -1,0 +1,73 @@
+[
+  {
+    "n": "1,000,000",
+    "what": "random key presses, 0 unlocks",
+    "name": "ChildLock",
+    "repo": "childlock",
+    "source": "https://github.com/crisptech/childlock#features"
+  },
+  {
+    "n": "38 MB",
+    "what": "of RAM while idle in the tray",
+    "name": "FrameKeep",
+    "repo": "framekeep",
+    "source": "https://github.com/crisptech/framekeep#whats-new-in-31"
+  },
+  {
+    "n": "36",
+    "what": "Bible translations in 27 languages",
+    "name": "Bible Widget",
+    "repo": "bible-widget",
+    "source": "https://github.com/crisptech/bible-widget#features"
+  },
+  {
+    "n": "32",
+    "what": "player slots on our Counter-Strike: Source server",
+    "name": "Crisp Jailbreak",
+    "href": "https://games.crisptech.dev/jailbreak/",
+    "source": "https://games.crisptech.dev/jailbreak/"
+  },
+  {
+    "n": "8",
+    "what": "outside programs it no longer needs, Blender and Calibre among them",
+    "name": "Latheport",
+    "repo": "Latheport",
+    "source": "https://github.com/crisptech/Latheport/blob/main/CHANGELOG.md"
+  },
+  {
+    "n": "4",
+    "what": "libraries of our own, in place of 7-Zip, Calibre, ImageMagick and Blender",
+    "name": "Libraries",
+    "href": "https://crisptech.dev/libraries/",
+    "source": "https://crisptech.dev/libraries/"
+  },
+  {
+    "n": "3",
+    "what": "music services in one window",
+    "name": "Duetport",
+    "repo": "duetport",
+    "source": "https://github.com/crisptech/duetport#readme"
+  },
+  {
+    "n": "0",
+    "what": "network calls from a password vault",
+    "name": "Faraday",
+    "repo": "project-faraday",
+    "source": "https://github.com/crisptech/project-faraday#overview"
+  },
+  {
+    "n": "0",
+    "what": "connections in 5 idle minutes",
+    "name": "Crisp browser",
+    "repo": "crisp-browser",
+    "note": "developer preview",
+    "source": "https://github.com/crisptech/crisp-browser#security-status-read-before-use"
+  },
+  {
+    "n": "??",
+    "what": "release date",
+    "name": "Farther",
+    "href": "https://games.crisptech.dev/",
+    "note": "in development"
+  }
+]

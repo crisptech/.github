@@ -1,0 +1,37 @@
+name: Profile
+
+# Rebuilds the profile page once a day, so its numbers stay true without anyone editing them.
+on:
+  schedule:
+    - cron: '47 6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node --test tools/build.test.mjs
+      - run: node tools/build.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save the page when a number changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Profile numbers up to date"
+          git push

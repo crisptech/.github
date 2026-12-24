@@ -1,14 +1,14 @@
 [
   {
     "n": "1,000,000",
-    "what": "random key presses, 0 unlocks",
+    "what": "random key presses on a locked keyboard, 0 unlocks",
     "name": "ChildLock",
     "repo": "childlock",
     "source": "https://github.com/crisptech/childlock#features"
   },
   {
     "n": "38 MB",
-    "what": "of RAM while idle in the tray",
+    "what": "of RAM while our screen recorder idles in the tray",
     "name": "FrameKeep",
     "repo": "framekeep",
     "source": "https://github.com/crisptech/framekeep#whats-new-in-31"
@@ -29,10 +29,10 @@
   },
   {
     "n": "8",
-    "what": "outside programs it no longer needs, Blender and Calibre among them",
+    "what": "outside programs our file converter no longer needs, Blender and Calibre among them",
     "name": "Latheport",
     "repo": "Latheport",
-    "source": "https://github.com/crisptech/Latheport/blob/main/CHANGELOG.md"
+    "source": "https://latheport.crisptech.dev/#measured"
   },
   {
     "n": "4",
@@ -57,7 +57,7 @@
   },
   {
     "n": "0",
-    "what": "connections in 5 idle minutes",
+    "what": "network connections in 5 idle minutes",
     "name": "Crisp browser",
     "repo": "crisp-browser",
     "note": "developer preview",

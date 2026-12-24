@@ -8,20 +8,25 @@ const root = new URL('../', import.meta.url);
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-/** One line of the ledger: the number (linked to where it was measured), then what it counts and the app in one cell, so a phone can wrap it. */
+/**
+ * One line of the ledger: the number (linked to where it was measured), then what it counts and the app in one
+ * cell, so a phone can wrap it. A bare number is no name for a link, so each one is given a spoken name.
+ */
 export function row(entry, version) {
   const number = entry.source
-    ? `<a href="${esc(entry.source)}"><b>${esc(entry.n)}</b></a>`
+    ? `<a href="${esc(entry.source)}" aria-label="${esc(`${entry.n} ${entry.what}, ${entry.name}: source`)}"><b>${esc(entry.n)}</b></a>`
     : `<b>${esc(entry.n)}</b>`;
   const href = entry.href ?? `https://github.com/${ORG}/${entry.repo}`;
   const small = [version, entry.note].filter(Boolean).join(', ');
-  const app = `<a href="${esc(href)}">${esc(entry.name)}</a>${small ? ` <sub>${esc(small)}</sub>` : ''}`;
+  const app = `<a href="${esc(href)}">${esc(entry.name)}</a>${small ? ` <sub>${esc(small).replace(/ /g, '&nbsp;')}</sub>` : ''}`;
   return `<tr><td align="right">${number}</td><td>${esc(entry.what)} · ${app}</td></tr>`;
 }
 
 export function render(ledger, versions) {
   const rows = ledger.map((e) => row(e, versions[e.repo]));
   return `<a href="https://crisptech.dev"><img src="assets/nothing-extra.svg" width="100%" alt="Crisp Tech. A contribution graph with all 366 squares filled; the ones that are not needed fall away and the 161 left shrink into a thin line that writes NOTHING EXTRA. Independent software for Windows."></a>
+
+Independent software for Windows.
 
 <table>
 ${rows.join('\n')}
@@ -52,7 +57,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   for (const e of ledger) if (e.repo) versions[e.repo] = await latest(e.repo);
   const out = render(ledger, versions);
   const file = new URL('profile/README.md', root);
-  const changed = readFileSync(file, 'utf8') !== out;
+  const changed = readFileSync(file, 'utf8').replace(/\r\n/g, '\n') !== out;
   if (changed) writeFileSync(file, out);
   console.log(changed ? 'profile/README.md updated' : 'profile/README.md already current');
 }

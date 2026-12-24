@@ -24,8 +24,8 @@ test('no em-dashes in what visitors read', () => {
 
 test('a row shows the version and the note in small print', () => {
   const html = row({ n: '0', what: 'x', name: 'Crisp browser', repo: 'crisp-browser', note: 'developer preview', source: 'https://example.com/a' }, '0.22.0');
-  assert.match(html, /<a href="https:\/\/example\.com\/a"><b>0<\/b><\/a>/);
-  assert.match(html, /<a href="https:\/\/github\.com\/crisptech\/crisp-browser">Crisp browser<\/a> <sub>0\.22\.0, developer preview<\/sub>/);
+  assert.match(html, /<a href="https:\/\/example\.com\/a" aria-label="0 x, Crisp browser: source"><b>0<\/b><\/a>/);
+  assert.match(html, /<a href="https:\/\/github\.com\/crisptech\/crisp-browser">Crisp browser<\/a> <sub>0\.22\.0,&nbsp;developer&nbsp;preview<\/sub>/);
 });
 
 test('a row without a release or a source still renders', () => {
@@ -47,4 +47,21 @@ test('latest strips the v, returns nothing for no release, and refuses anything 
   assert.equal(await latest('a', reply(404, {})), undefined);
   await assert.rejects(latest('a', reply(403, {})), /403/);
   await assert.rejects(latest('a', reply(200, { tag_name: 'nightly' })), /unexpected/);
+});
+
+test('no two number links share a spoken name', () => {
+  const names = render(ledger, {}).match(/aria-label="[^"]+"/g);
+  assert.equal(names.length, ledger.filter((e) => e.source).length);
+  assert.equal(new Set(names).size, names.length);
+});
+
+test('every line says what kind of thing the app is, or its name does', () => {
+  const by = Object.fromEntries(ledger.map((e) => [e.name, e.what]));
+  assert.match(by.FrameKeep, /screen recorder/);
+  assert.match(by.Latheport, /file converter/);
+  assert.match(by.ChildLock, /keyboard/);
+});
+
+test('the page says what Crisp Tech is in text, not only inside the picture', () => {
+  assert.match(render(ledger, {}), /<\/a>\r?\n\r?\nIndependent software for Windows\.\r?\n\r?\n<table>/);
 });
